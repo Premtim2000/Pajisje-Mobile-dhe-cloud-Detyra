@@ -35,6 +35,10 @@ local.properties
 !debug.keystore
 .kotlin/
 
+android/build/
+ios/build/
+.gradle/
+.expo/
 # node.js
 #
 node_modules/
